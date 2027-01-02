@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chaffbox support</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fbf9f4; --text: #22282b; --soft: #59615f; --link: #875412; --line: #ddd7ca; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #15191c; --text: #f3eee4; --soft: #a9b0ae; --link: #d39b55; --line: #36424a; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.6 system-ui, sans-serif; overflow-wrap: break-word; }
+  main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .5rem; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 2.5rem 0 .5rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: .5rem; }
+  a { color: var(--link); }
+  .date { color: var(--soft); }
+  .short { border: solid var(--line); border-width: 1px 0; padding: 1rem 0; margin: 1.5rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Chaffbox support</h1>
+<p>Chaffbox is an iPhone app that reads your Magic: The Gathering cards with the camera and shows their prices, so you can pull the keepers from your bulk.</p>
+
+<p class="short"><strong>Contact:</strong> <a href="mailto:support@hollowbody.dev">support@hollowbody.dev</a></p>
+
+<h2>A card is not recognised</h2>
+<ul>
+  <li>Hold the card inside the frame. If it is dark, turn on the light with the lightning button.</li>
+  <li>Chaffbox works best with cards that have the set code printed at the bottom left, from about 2014 on.</li>
+  <li>Cards from sets newer than the app’s card list are not recognised yet. Settings, then “About and licences”, shows the date of the list.</li>
+  <li>If a card is marked “Check printing”, open it from the box and tap “Check printing” to choose the right one.</li>
+</ul>
+
+<h2>A card has no price</h2>
+<p>Prices are in euros and come from Scryfall. “No price” means Chaffbox has no price from Scryfall for that card. Such cards are not counted in the total.</p>
+<p>“price…” means the price has not arrived yet. Scanning works without internet, but new prices need it. Prices are fetched at most once a day, and older ones are shown when you are offline.</p>
+
+<h2>Camera access is off</h2>
+<p>Tap “Open Settings” on the screen that says Chaffbox can’t see your cards, and allow the camera. Pictures stay on your iPhone.</p>
+
+<h2>How to share a box</h2>
+<p>Open the box and tap the share button. All its cards are shared as a CSV file, which goes to the app or person you choose.</p>
+
+<h2>Where your data is kept</h2>
+<p>Your boxes and settings are stored in the app on your iPhone. There is no account. Deleting the app deletes its data from the iPhone. If you back up your iPhone, the backup can contain your boxes.</p>
+<p>Read the <a href="https://felipevlourenco.github.io/chaffbox-privacy/">privacy policy</a>.</p>
+
+<p class="date">Chaffbox is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.</p>
+</main>
+</body>
+</html>
